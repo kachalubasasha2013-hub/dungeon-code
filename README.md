@@ -1,2 +1,2 @@
 ﻿# RPG Battle Game
-Статус: старт
+Статус: оновлено опис у feature-readme
