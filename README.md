@@ -7,3 +7,5 @@
 
 ## Історія комітів
 ![Git Graph](git-graph.png)
+
+- Release v1.1 verified
