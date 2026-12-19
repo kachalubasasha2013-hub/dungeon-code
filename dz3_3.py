@@ -1,6 +1,5 @@
 import random
 
-# Генеруємо список з 15 випадкових чисел в діапазоні від -10 до 10 для прикладу
 numbers = [random.randint(-10, 10) for _ in range(15)]
 print(f"Згенерований список: {numbers}")
 
@@ -8,8 +7,8 @@ neg_count = 0
 pos_count = 0
 zero_count = 0
 
-min_positive = None  # Початково значення не визначене
-max_negative = None  # Початково значення не визначене
+min_positive = None  
+max_negative = None  
 
 for num in numbers:
     if num > 0:

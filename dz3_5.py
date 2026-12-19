@@ -1,6 +1,5 @@
 expression = input("Введіть арифметичний вираз (наприклад, 23+12): ").strip()
 
-# Шукаємо знак операції та розділяємо рядок
 operator = None
 for op in ['+', '-', '*', '/']:
     if op in expression:
